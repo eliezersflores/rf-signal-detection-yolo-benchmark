@@ -1,0 +1,23 @@
+Model: YOLOv8m
+Split: test (1711 images, 9451 annotations)
+
+Standard detection metrics:
+  mAP@0.5:      0.941743
+  mAP@0.5:0.95: 0.794032
+  Precision:    0.982712
+  Recall:       0.914196
+
+Box-level confusion at conf=0.25, IoU=0.5:
+  TP=8633  FP=261  FN=818
+  P_D       = 91.34%  (95% CI 90.77--91.91)
+  Precision = 97.07%  (95% CI 96.67--97.46)
+  F1        = 94.12%  (95% CI 93.70--94.53)
+
+Best-F1 operating point: conf=0.4, P_D=89.98%, precision=98.87%, F1=94.22%
+
+P_D by annotation area:
+  small   n=3131   P_D=93.17%
+  medium  n=5995   P_D=89.94%
+  large   n=325    P_D=99.69%
+
+Cost: params=25840339, GFLOPs=78.6886656, latency=5.50 ms (p95 5.76 ms)

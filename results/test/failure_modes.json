@@ -1,0 +1,39 @@
+{
+  "conf": 0.25,
+  "iou_match": 0.5,
+  "touch_iou": 0.05,
+  "models": {
+    "yolo26m": {
+      "small": {
+        "annotations": 3131,
+        "missed": 219,
+        "complete_miss": 140,
+        "localization_failure": 75,
+        "merged_detection": 4,
+        "complete_miss_share": 0.639269406392694,
+        "localization_failure_share": 0.3424657534246575,
+        "merged_detection_share": 0.0182648401826484
+      },
+      "medium": {
+        "annotations": 5995,
+        "missed": 567,
+        "complete_miss": 538,
+        "localization_failure": 17,
+        "merged_detection": 12,
+        "complete_miss_share": 0.9488536155202821,
+        "localization_failure_share": 0.029982363315696647,
+        "merged_detection_share": 0.021164021164021163
+      },
+      "large": {
+        "annotations": 325,
+        "missed": 0,
+        "complete_miss": 0,
+        "localization_failure": 0,
+        "merged_detection": 0,
+        "complete_miss_share": 0.0,
+        "localization_failure_share": 0.0,
+        "merged_detection_share": 0.0
+      }
+    }
+  }
+}

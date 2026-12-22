@@ -1,0 +1,10 @@
+annotations matched to COCO: 9451 (ground truth: 9451)
+SNR quartiles (dB): [       26.7        36.1        43.3] | range: -12.2 - 82.9
+Q1: P_D = 91.5%  (n=2363)
+Q2: P_D = 91.1%  (n=2363)
+Q3: P_D = 91.4%  (n=2362)
+Q4: P_D = 92.7%  (n=2363)
+medium bin: mean SNR of detected 33.3 dB, of missed 32.6 dB
+medium bin, short-wideband (w/h<=0.18): P_D = 98.7% (n=2000, mean SNR 33.7 dB)
+medium bin, intermediate (w/h<=0.72): P_D = 99.7% (n=1997, mean SNR 33.0 dB)
+medium bin, long-narrowband (w/h<=inf): P_D = 73.2% (n=1998, mean SNR 33.0 dB)

@@ -1,0 +1,40 @@
+{
+  "model": "yolo26m",
+  "weights": "runs/train/yolo26m/weights/best.pt",
+  "split": "test",
+  "conference_report": {
+    "tp": 8588,
+    "fp": 201,
+    "fn": 863,
+    "pd": 0.9087,
+    "precision": 0.9771
+  },
+  "framework_confusion_matrix": {
+    "0.001": {
+      "tp": 8690.0,
+      "fp": 260.0,
+      "fn": 761.0,
+      "pd": 0.9194794201671781,
+      "precision": 0.9709497206703911
+    },
+    "0.25": {
+      "tp": 8690.0,
+      "fp": 260.0,
+      "fn": 761.0,
+      "pd": 0.9194794201671781,
+      "precision": 0.9709497206703911
+    }
+  },
+  "greedy_matching": {
+    "conf": 0.25,
+    "iou_match": 0.5,
+    "tp": 8665,
+    "fp": 407,
+    "fn": 786,
+    "n_annotations": 9451,
+    "n_predictions": 9072,
+    "pd": 0.9168341974394244,
+    "precision": 0.955136684303351,
+    "f1": 0.9355935863521028
+  }
+}

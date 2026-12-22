@@ -1,0 +1,23 @@
+Model: YOLOv26s
+Split: test (1711 images, 9451 annotations)
+
+Standard detection metrics:
+  mAP@0.5:      0.954506
+  mAP@0.5:0.95: 0.808346
+  Precision:    0.980481
+  Recall:       0.903556
+
+Box-level confusion at conf=0.25, IoU=0.5:
+  TP=8659  FP=433  FN=792
+  P_D       = 91.62%  (95% CI 91.05--92.17)
+  Precision = 95.24%  (95% CI 94.78--95.72)
+  F1        = 93.39%  (95% CI 93.00--93.79)
+
+Best-F1 operating point: conf=0.4, P_D=90.01%, precision=98.01%, F1=93.84%
+
+P_D by annotation area:
+  small   n=3131   P_D=92.94%
+  medium  n=5995   P_D=90.49%
+  large   n=325    P_D=99.69%
+
+Cost: params=9465567, GFLOPs=20.522496, latency=6.22 ms (p95 6.27 ms)

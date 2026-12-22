@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+# spectrogram dataset (rebuild with build_dataset.py)
+data/
+# checkpoints and training outputs (reproduce with run_benchmark.py)
+runs/
+# COCO-pretrained checkpoints (download with weights/fetch_weights.sh)
+weights/*.pt
+# generated dataset YAML (paths.write_dataset_config)
+config/
+results/logs/
+*.log

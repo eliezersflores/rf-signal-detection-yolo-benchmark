@@ -1,0 +1,23 @@
+Model: YOLOv26l (NMS)
+Split: test (1711 images, 9451 annotations)
+
+Standard detection metrics:
+  mAP@0.5:      0.961261
+  mAP@0.5:0.95: 0.822575
+  Precision:    0.979821
+  Recall:       0.929922
+
+Box-level confusion at conf=0.25, IoU=0.5:
+  TP=8741  FP=255  FN=710
+  P_D       = 92.49%  (95% CI 91.97--93.02)
+  Precision = 97.17%  (95% CI 96.77--97.53)
+  F1        = 94.77%  (95% CI 94.40--95.14)
+
+Best-F1 operating point: conf=0.3, P_D=92.02%, precision=97.85%, F1=94.85%
+
+P_D by annotation area:
+  small   n=3131   P_D=93.26%
+  medium  n=5995   P_D=91.68%
+  large   n=325    P_D=100.00%
+
+Cost: params=26142622, GFLOPs=86.0954624, latency=9.53 ms (p95 9.71 ms)
